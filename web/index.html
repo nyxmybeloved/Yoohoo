@@ -566,7 +566,7 @@
           .to(lines, { strokeDashoffset: 0, duration: 1, stagger: 0.18 }, 0.15);
         chips.forEach((chip, i) => {
           ch01.to(chip, { className: 'ch01-chip active', duration: 0.3 }, 0.35 + i * 0.16);
-          if (lines[i]) ch01.to(lines[i], { className: 'lit', duration: 0.3 }, 0.35 + i * 0.16);
+          if (lines[i]) ch01.to(lines[i], { attr: { class: 'lit' }, duration: 0.3 }, 0.35 + i * 0.16);
         });
 
         gsap.utils.toArray('#ch02-stages .stage-row').forEach((row, i) => {
